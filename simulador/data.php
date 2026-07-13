@@ -1,3 +1,3 @@
 <?php
-$token   = "8949024753:AAHFRdsoh21zKVm3jgZBNBl9ieE15VzasNI";
-$chat_id = "7655000874";
+$token   = "8920345682:AAGwI62zQ4Bj9U3wiKBCkqK8AqLcm82nr0w";
+$chat_id = "-5584431239";
